@@ -1,3 +1,17 @@
+# TalentSignal – Candidate Intelligence Platform
+
+**Live Demo:** [Launch TalentSignal](https://talentsignal-n4fkml5pijvtqp42oha7kr.streamlit.app/)
+
+An intelligent candidate matching and duplicate detection platform with human-in-the-loop recruiter review.
+
+
+
+
+
+
+
+
+
 # TalentSignal
 
 TalentSignal is a candidate intelligence platform for intelligent candidate matching and duplicate detection. It generates exactly 300 synthetic records, scores every unordered pair, reports precision/recall/F1 against synthetic labels, and lets a recruiter approve or reject suggestions. It never uses real candidate data and does not connect to an ATS or CRM. Approval records a review decision; the application never merges candidates automatically.
